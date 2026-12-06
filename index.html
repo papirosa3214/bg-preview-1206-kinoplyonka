@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бизнесопора — деньги, которые держат контракт</title>
+<meta name="description" content="Банковские гарантии, РКО, кредитование и факторинг для бизнеса. 44-ФЗ и 223-ФЗ. Подбираем банк и ведём сделку до исполнения.">
+<meta property="og:title" content="Бизнесопора — деньги, которые держат контракт">
+<meta property="og:description" content="Четыре финансовых инструмента между победой в тендере и оплатой по контракту.">
+<meta property="og:image" content="assets/poster.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/onest-500-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/poster.jpg" as="image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="header__inner">
+    <a class="brand" href="#top" aria-label="Бизнесопора — на главную">
+      <span class="brand__mark" aria-hidden="true">Б</span>
+      <span class="brand__text">
+        <span class="brand__name">Бизнесопора</span>
+        <span class="brand__sub">финансовая опора бизнеса</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#guarantee">Гарантии</a>
+      <a href="#rko">РКО</a>
+      <a href="#credit">Кредитование</a>
+      <a href="#factoring">Факторинг</a>
+      <a href="#process">Как работает</a>
+    </nav>
+
+    <div class="header__side">
+      <a class="header__phone" href="tel:+74950000000">+7 495 000-00-00</a>
+      <button class="btn btn--brass btn--sm" data-router>Подобрать инструмент</button>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <nav aria-label="Мобильная навигация">
+    <a href="#guarantee"><span>01</span>Гарантии</a>
+    <a href="#rko"><span>02</span>РКО</a>
+    <a href="#credit"><span>03</span>Кредитование</a>
+    <a href="#factoring"><span>04</span>Факторинг</a>
+    <a href="#process"><span>05</span>Как работает</a>
+    <a href="#faq"><span>06</span>Вопросы</a>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a class="header__phone" href="tel:+74950000000">+7 495 000-00-00</a>
+    <button class="btn btn--brass" data-router>Подобрать инструмент</button>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Бизнесопора">
+    <div class="hero__media">
+      <video id="heroVideo" class="hero__video" autoplay muted loop playsinline preload="metadata" poster="assets/poster.jpg" aria-hidden="true">
+        <source src="assets/hero.webm" type="video/webm">
+        <source src="assets/hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero__grain" aria-hidden="true"></div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow reveal" style="--d:60ms"><span class="eyebrow__dot"></span>Финансовая опора бизнеса · 44-ФЗ / 223-ФЗ</p>
+        <h1 class="hero__title reveal" style="--d:140ms">Деньги, которые<br>держат <span>контракт</span></h1>
+        <p class="hero__lede reveal" style="--d:240ms">Гарантии, расчётный счёт, кредит и факторинг — четыре инструмента, которые закрывают разрыв между победой в тендере и оплатой по контракту.</p>
+        <div class="hero__actions reveal" style="--d:340ms">
+          <button class="btn btn--brass" data-router>Подобрать инструмент</button>
+          <a class="btn btn--ghost" href="#process">Как это работает</a>
+        </div>
+        <p class="hero__micro reveal" style="--d:420ms">Решение по гарантиям принимает банк · без заморозки оборота</p>
+      </div>
+
+      <div class="hero__rail reveal" style="--d:520ms" aria-hidden="true">
+        <span class="hero__tc">00:13</span>
+        <span class="hero__tc-line"></span>
+        <span class="hero__tc">loop · muted</span>
+      </div>
+    </div>
+
+    <div class="hero__index">
+      <a href="#guarantee"><span class="num">01</span><span class="name">Гарантии</span><span class="note">вход в тендер</span></a>
+      <a href="#rko"><span class="num">02</span><span class="name">РКО</span><span class="note">счёт под контракт</span></a>
+      <a href="#credit"><span class="num">03</span><span class="name">Кредитование</span><span class="note">деньги на исполнение</span></a>
+      <a href="#factoring"><span class="num">04</span><span class="name">Факторинг</span><span class="note">отсрочка — не ваша</span></a>
+    </div>
+  </section>
+
+  <!-- ROUTE -->
+  <section class="route section" id="route">
+    <div class="wrap">
+      <div class="section__head section__head--split">
+        <div>
+          <p class="eyebrow reveal">Четыре инструмента. Один маршрут.</p>
+          <h2 class="h2 reveal" style="--d:80ms">Не одна услуга,<br>а опора на весь контракт</h2>
+        </div>
+        <p class="lede reveal" style="--d:160ms">Инструмент выбирается под ситуацию: вход в тендер, исполнение, кассовый разрыв или отсрочка заказчика. Дальше ведём одним маршрутом.</p>
+      </div>
+
+      <div class="route__list">
+        <a class="route__row reveal" href="#guarantee">
+          <span class="route__num">01</span>
+          <span class="route__name">Банковские гарантии</span>
+          <span class="route__desc">Заявка и контракт закрыты банком, оборот остаётся в работе.</span>
+          <span class="route__arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="route__row reveal" style="--d:60ms" href="#rko">
+          <span class="route__num">02</span>
+          <span class="route__name">РКО</span>
+          <span class="route__desc">Счёт, через который проходит контракт, а не только зарплата.</span>
+          <span class="route__arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="route__row reveal" style="--d:120ms" href="#credit">
+          <span class="route__num">03</span>
+          <span class="route__name">Кредитование</span>
+          <span class="route__desc">Деньги на исполнение — до того, как заказчик заплатит.</span>
+          <span class="route__arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="route__row reveal" style="--d:180ms" href="#factoring">
+          <span class="route__num">04</span>
+          <span class="route__name">Факторинг</span>
+          <span class="route__desc">Оплата по поставке сегодня, а не через 60 дней.</span>
+          <span class="route__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 GUARANTEE -->
+  <section class="product" id="guarantee" data-theme="dark">
+    <div class="wrap product__wrap">
+      <div class="product__body">
+        <p class="product__num reveal">01 <span>/ Банковские гарантии</span></p>
+        <h2 class="h2 reveal" style="--d:60ms">Войти в тендер,<br>не вынимая деньги<br>из оборота</h2>
+        <p class="lede reveal" style="--d:120ms">Гарантия банка вместо депозита: заявка, контракт и аванс закрыты, оборот — в работе.</p>
+
+        <ol class="situations">
+          <li class="reveal"><span class="situations__n">1</span><div><b>Заявка на закупку</b><p>Обеспечиваем участие, чтобы не замораживать сумму на счёте.</p></div></li>
+          <li class="reveal" style="--d:60ms"><span class="situations__n">2</span><div><b>Подписание контракта</b><p>Подтверждаем исполнение, когда заказчик требует гарантию.</p></div></li>
+          <li class="reveal" style="--d:120ms"><span class="situations__n">3</span><div><b>Получение аванса</b><p>Закрываем возврат аванса, если контракт не пошёл.</p></div></li>
+          <li class="reveal" style="--d:180ms"><span class="situations__n">4</span><div><b>Гарантийный срок</b><p>Держим обязательства после сдачи, пока объект на гарантии.</p></div></li>
+        </ol>
+
+        <div class="product__cta reveal" style="--d:220ms">
+          <button class="btn btn--brass" data-router data-product="guarantee">Подобрать гарантию</button>
+          <p class="micro">44-ФЗ, 223-ФЗ и коммерческие закупки. Решение принимает банк.</p>
+        </div>
+      </div>
+
+      <figure class="product__figure reveal" style="--d:160ms">
+        <img src="assets/still-guarantee.jpg" alt="Подписание контракта: рука с ручкой над документом" loading="lazy">
+        <figcaption>кадр 02 · подпись и печать</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 02 RKO -->
+  <section class="product product--light product--flip" id="rko" data-theme="light">
+    <div class="wrap product__wrap">
+      <div class="product__body">
+        <p class="product__num reveal">02 <span>/ Расчётно-кассовое обслуживание</span></p>
+        <h2 class="h2 reveal" style="--d:60ms">Счёт, который<br>не тормозит контракт</h2>
+        <p class="lede reveal" style="--d:120ms">Платежи в день обращения и менеджер, который знает ваш тендер, а не только выписку.</p>
+
+        <ul class="bullets">
+          <li class="reveal"><b>Платежи и поступления</b><span>под контролем, без очередей и сюрпризов в день сделки.</span></li>
+          <li class="reveal" style="--d:60ms"><b>Зарплата, эквайринг и бюджет</b><span>в одном кабинете, без переключения между сервисами.</span></li>
+          <li class="reveal" style="--d:120ms"><b>Менеджер</b><span>читает ваши контракты и понимает, когда ждать оплату.</span></li>
+        </ul>
+
+        <div class="product__cta reveal" style="--d:180ms">
+          <button class="btn btn--brass" data-router data-product="rko">Открыть счёт</button>
+          <p class="micro">Открытие и ведение — по тарифу выбранного банка.</p>
+        </div>
+      </div>
+
+      <figure class="product__figure reveal" style="--d:160ms">
+        <img src="assets/still-rko.jpg" alt="Работа за ноутбуком поздним вечером" loading="lazy">
+        <figcaption>кадр 01 · тендерный отдел, вечер</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 03 CREDIT -->
+  <section class="product" id="credit" data-theme="dark">
+    <div class="wrap product__wrap">
+      <div class="product__body">
+        <p class="product__num reveal">03 <span>/ Кредитование</span></p>
+        <h2 class="h2 reveal" style="--d:60ms">Деньги на исполнение,<br>пока заказчик думает</h2>
+        <p class="lede reveal" style="--d:120ms">Кредитная линия под контракт: оборотка, оборудование, аванс — с графиком под поступления.</p>
+
+        <ul class="bullets">
+          <li class="reveal"><b>Лимит под подтверждённый контракт</b><span>а не под залог офиса.</span></li>
+          <li class="reveal" style="--d:60ms"><b>Транши по этапам</b><span>проценты только за то, что взяли.</span></li>
+          <li class="reveal" style="--d:120ms"><b>График под кассовый план</b><span>а не «средний по рынку».</span></li>
+        </ul>
+
+        <div class="product__cta reveal" style="--d:180ms">
+          <button class="btn btn--brass" data-router data-product="credit">Рассчитать лимит</button>
+          <p class="micro">Условия и ставку утверждает банк после проверки.</p>
+        </div>
+      </div>
+
+      <figure class="product__figure reveal" style="--d:160ms">
+        <img src="assets/still-credit.jpg" alt="Рабочая встреча за столом с документами и ноутбуками" loading="lazy">
+        <figcaption>кадр 03 · расчёт по контракту</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 04 FACTORING -->
+  <section class="product product--light product--flip" id="factoring" data-theme="light">
+    <div class="wrap product__wrap">
+      <div class="product__body">
+        <p class="product__num reveal">04 <span>/ Факторинг</span></p>
+        <h2 class="h2 reveal" style="--d:60ms">Оплата сегодня,<br>а не через 60 дней</h2>
+        <p class="lede reveal" style="--d:120ms">Отдаёте поставку — получаете деньги. Отсрочка заказчика перестаёт быть вашей проблемой.</p>
+
+        <ul class="bullets">
+          <li class="reveal"><b>Финансирование под уступку дебиторки</b><span>сразу после приёмки документов.</span></li>
+          <li class="reveal" style="--d:60ms"><b>Без нового кредита и залога</b><span>закрываем кассовый разрыв, а не наращиваем долг.</span></li>
+          <li class="reveal" style="--d:120ms"><b>Заказчик платит в свой срок</b><span>вы закупаете следующую партию.</span></li>
+        </ul>
+
+        <div class="product__cta reveal" style="--d:180ms">
+          <button class="btn btn--brass" data-router data-product="factoring">Разморозить деньги</button>
+          <p class="micro">Финансирование — под действующие договоры поставки.</p>
+        </div>
+      </div>
+
+      <figure class="product__figure reveal" style="--d:160ms">
+        <img src="assets/still-factoring.jpg" alt="Переговоры в банке: двое руководителей за ноутбуком" loading="lazy">
+        <figcaption>кадр 04 · переговорная, банк</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process section" id="process" data-theme="light">
+    <div class="wrap">
+      <div class="section__head section__head--split">
+        <div>
+          <p class="eyebrow reveal">Как проходит</p>
+          <h2 class="h2 reveal" style="--d:60ms">Четыре шага,<br>одинаковых для<br>любого продукта</h2>
+        </div>
+        <p class="lede reveal" style="--d:120ms">На каждом шаге понятно, что нужно от вас и сколько это займёт. Без анкеты на сорок листов и без «пришлите всё, мы посмотрим».</p>
+      </div>
+
+      <ol class="steps">
+        <li class="reveal">
+          <span class="steps__num">01</span>
+          <h3>Разговор</h3>
+          <p class="steps__time">15 минут</p>
+          <p>Контракт, сроки, сумма. Слушаем задачу, а не заполняем форму.</p>
+        </li>
+        <li class="reveal" style="--d:80ms">
+          <span class="steps__num">02</span>
+          <h3>Маршрут</h3>
+          <p class="steps__time">до подачи</p>
+          <p>Показываем 2–3 варианта с ценой и сроком. Выбираете, куда идём.</p>
+        </li>
+        <li class="reveal" style="--d:160ms">
+          <span class="steps__num">03</span>
+          <h3>Документы</h3>
+          <p class="steps__time">один раз</p>
+          <p>Собираем пакет и подаём только туда, куда согласовали.</p>
+        </li>
+        <li class="reveal" style="--d:240ms">
+          <span class="steps__num">04</span>
+          <h3>Сделка</h3>
+          <p class="steps__time">до закрытия</p>
+          <p>Ведём до выдачи и исполнения обязательств. Один человек на связи.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="cases section" id="cases" data-theme="light">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow reveal">Примеры</p>
+        <h2 class="h2 reveal" style="--d:60ms">Не «одобрили»,<br>а довели до результата</h2>
+      </div>
+
+      <div class="cases__grid">
+        <article class="case reveal">
+          <p class="case__tag">Пример · гарантии</p>
+          <h3>Производство, три контракта за квартал</h3>
+          <dl>
+            <div><dt>Ситуация</dt><dd>Три закупки выиграны, но обеспечение по каждой требовало вывести из оборота около 12 млн ₽.</dd></div>
+            <div><dt>Решение</dt><dd>Подобрали банк под профиль компании, оформили гарантии исполнения и на аванс.</dd></div>
+            <div><dt>Результат</dt><dd>Оборот остался в производстве, контракты подписаны в срок.</dd></div>
+          </dl>
+        </article>
+        <article class="case reveal" style="--d:100ms">
+          <p class="case__tag">Пример · факторинг</p>
+          <h3>Поставщик с отсрочкой 60 дней</h3>
+          <dl>
+            <div><dt>Ситуация</dt><dd>Отгрузки шли, а деньги возвращались через два месяца — не хватало на следующую партию.</dd></div>
+            <div><dt>Решение</dt><dd>Подключили факторинг под дебиторку по действующим договорам.</dd></div>
+            <div><dt>Результат</dt><dd>Следующая партия закупалась из полученных денег, а не из кредитной линии.</dd></div>
+          </dl>
+        </article>
+      </div>
+      <p class="cases__note">Названия, суммы и сроки изменены. Это примеры сценариев, а не отчёты клиентов.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section" id="faq" data-theme="dark">
+    <div class="wrap faq__wrap">
+      <div class="faq__head">
+        <p class="eyebrow reveal">Вопросы</p>
+        <h2 class="h2 reveal" style="--d:60ms">Коротко<br>о главном</h2>
+        <p class="lede reveal" style="--d:120ms">Если вашего вопроса здесь нет — задайте его в разговоре. Это быстрее, чем читать ещё один сайт.</p>
+        <button class="btn btn--ghost reveal" style="--d:180ms" data-router>Задать вопрос</button>
+      </div>
+
+      <div class="faq__list">
+        <details class="reveal">
+          <summary>Сколько стоит банковская гарантия?</summary>
+          <p>Комиссия зависит от банка, суммы, срока и обеспечения. До подачи показываем 2–3 варианта с ценой и сроком — вы видите, за что платите.</p>
+        </details>
+        <details class="reveal" style="--d:50ms">
+          <summary>Можно ли получить гарантию без залога?</summary>
+          <p>Часто достаточно обеспечения по самому контракту. Банк смотрит профиль компании, обороты и историю исполнения — под это и подбираем банк.</p>
+        </details>
+        <details class="reveal" style="--d:100ms">
+          <summary>Работаете с 44-ФЗ и 223-ФЗ?</summary>
+          <p>Да, и с коммерческими закупками. Для государственных контрактов учитываем требования заказчика к форме и сроку гарантии.</p>
+        </details>
+        <details class="reveal" style="--d:150ms">
+          <summary>Сколько занимает выдача?</summary>
+          <p>От одного дня при готовом пакете. Точный срок зависит от банка и суммы — называем его до подачи, а не «в процессе».</p>
+        </details>
+        <details class="reveal" style="--d:200ms">
+          <summary>Что нужно для старта?</summary>
+          <p>Реквизиты, проект контракта или извещение, суммы и сроки. Остальное соберём вместе и подадим один раз.</p>
+        </details>
+        <details class="reveal" style="--d:250ms">
+          <summary>Вы банк или посредник?</summary>
+          <p>Финансовый партнёр: подбираем банк под задачу и ведём сделку до исполнения. Решение по гарантии принимает банк.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final" id="contact" data-theme="dark">
+    <div class="wrap final__wrap">
+      <div class="final__body">
+        <p class="eyebrow reveal">Старт</p>
+        <h2 class="h2 reveal" style="--d:60ms">Соберём маршрут<br>под ваш контракт</h2>
+        <p class="lede reveal" style="--d:120ms">Пятнадцать минут разговора — и вы знаете, какой инструмент нужен, в каком банке и что это стоит.</p>
+        <div class="final__contacts reveal" style="--d:180ms">
+          <a href="tel:+74950000000">+7 495 000-00-00</a>
+          <a href="mailto:hello@businessopora.ru">hello@businessopora.ru</a>
+        </div>
+      </div>
+
+      <form class="form reveal" style="--d:140ms" id="leadForm" novalidate>
+        <div class="form__row">
+          <label for="f-name">Имя</label>
+          <input id="f-name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
+        </div>
+        <div class="form__row">
+          <label for="f-phone">Телефон</label>
+          <input id="f-phone" name="phone" type="tel" placeholder="+7 ___ ___-__-__" autocomplete="tel" required>
+        </div>
+        <div class="form__row">
+          <label for="f-task">Задача</label>
+          <select id="f-task" name="task">
+            <option>Войти в тендер</option>
+            <option>Подписать контракт и получить аванс</option>
+            <option>Открыть счёт под контракт</option>
+            <option>Не хватает денег на исполнение</option>
+            <option>Заказчик платит через 30–90 дней</option>
+            <option>Пока просто изучаю</option>
+          </select>
+        </div>
+        <button class="btn btn--brass btn--full" type="submit">Получить расчёт</button>
+        <p class="form__note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+        <p class="form__status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__wrap">
+    <div class="footer__brand">
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true">Б</span>
+        <span class="brand__text"><span class="brand__name">Бизнесопора</span><span class="brand__sub">финансовая опора бизнеса</span></span>
+      </a>
+      <p>Банковские гарантии, РКО, кредитование и факторинг. 44-ФЗ и 223-ФЗ.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Продукты">
+      <a href="#guarantee">Гарантии</a>
+      <a href="#rko">РКО</a>
+      <a href="#credit">Кредитование</a>
+      <a href="#factoring">Факторинг</a>
+    </nav>
+    <div class="footer__legal">
+      <p>© 2026 Бизнесопора</p>
+      <p>Демонстрационный макет. Реквизиты и политика — перед публикацией.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ROUTER MODAL -->
+<div class="modal" id="router" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="routerTitle">
+    <button class="modal__close" data-close aria-label="Закрыть">×</button>
+
+    <div class="modal__step" data-step="1">
+      <p class="modal__eyebrow">Шаг 1 из 2 · ситуация</p>
+      <h3 class="modal__title" id="routerTitle">Что сейчас важнее?</h3>
+      <div class="router__options">
+        <button data-pick="guarantee"><span>01</span>Войти в тендер или подписать контракт</button>
+        <button data-pick="rko"><span>02</span>Нужен счёт, через который идёт контракт</button>
+        <button data-pick="credit"><span>03</span>Не хватает денег на исполнение</button>
+        <button data-pick="factoring"><span>04</span>Заказчик платит через 30–90 дней</button>
+        <button data-pick="guarantee"><span>05</span>Пока просто сравниваю варианты</button>
+      </div>
+    </div>
+
+    <div class="modal__step" data-step="2" hidden>
+      <p class="modal__eyebrow">Шаг 2 из 2 · контакт</p>
+      <h3 class="modal__title">Рекомендуем: <span id="routerProduct">банковские гарантии</span></h3>
+      <p class="modal__text" id="routerText"></p>
+      <form class="form form--modal" id="routerForm" novalidate>
+        <div class="form__row">
+          <label for="r-name">Имя</label>
+          <input id="r-name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
+        </div>
+        <div class="form__row">
+          <label for="r-phone">Телефон</label>
+          <input id="r-phone" name="phone" type="tel" placeholder="+7 ___ ___-__-__" autocomplete="tel" required>
+        </div>
+        <button class="btn btn--brass btn--full" type="submit">Получить расчёт</button>
+        <p class="form__note">Разговор 15 минут. Без анкеты на сорок листов.</p>
+        <p class="form__status" id="routerStatus" role="status"></p>
+      </form>
+      <button class="modal__back" data-back>← Другая ситуация</button>
+    </div>
+
+    <div class="modal__step" data-step="3" hidden>
+      <p class="modal__eyebrow">Готово</p>
+      <h3 class="modal__title">Заявка собрана</h3>
+      <p class="modal__text">В рабочей версии здесь появится номер заявки и срок ответа. Это демонстрационный макет — данные никуда не отправлены.</p>
+      <button class="btn btn--brass btn--full" data-close>Вернуться на сайт</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
